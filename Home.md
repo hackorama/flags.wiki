@@ -1,1 +1,1 @@
-Welcome to the flags wiki!
+[Flags Micro Service](https://github.com/hackorama/flags/wiki/Flags-Micro-Service)
