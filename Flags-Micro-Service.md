@@ -1,0 +1,28 @@
+# Flags Micro Service
+
+Three different flavors of the same Flags Micro Service.
+
+Project | Focus |
+--------|-------|
+[Flags](https://github.com/hackorama/flags) | Design | 
+[Tiny Flags](https://github.com/hackorama/tinyflags) | Simple, Minimal |
+[Spring Flags](https://github.com/hackorama/tinyflags) | Spring |
+
+## Flags
+
+* Focus on design approach with extensibility, portability and flexibility. 
+* The service could be easily deployed on any web framework Spring, Sparkjava, Vert.x etc.
+* The service could be easily backed by any data platform RDBMS, key value or doc stores.
+
+## Tiny Flags
+
+* Implement the functionality quickly with minimum code.
+* Easy to understand single class implementation with no complexity.
+
+## Spring Flags
+
+* Implementation focused to leverage the best practices and conventions of Spring Boot framework.
+
+
+
+
