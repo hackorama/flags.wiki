@@ -6,7 +6,7 @@ Project | Focus |
 --------|-------|
 [Flags](https://github.com/hackorama/flags) | Design | 
 [Tiny Flags](https://github.com/hackorama/tinyflags) | Simple, Minimal |
-[Spring Flags](https://github.com/hackorama/tinyflags) | Spring |
+[Spring Flags](https://github.com/hackorama/springflags) | Spring Boot |
 
 ## Flags
 
