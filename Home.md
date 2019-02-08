@@ -1,8 +1,18 @@
 ## Design
 
-![Flags Design](https://github.com/hackorama/flagdesign/blob/master/flags.png)
+### Service Design
 
-[PlantUML Source ](https://github.com/hackorama/flagdesign/blob/master/flags.uml)
+![Flags Service Design](https://github.com/hackorama/flagdesign/blob/master/flags.png)
+
+[PlantUML Source](https://github.com/hackorama/flagdesign/blob/master/flags.uml)
+
+### Data Model
+
+![Flags Data Design](https://github.com/hackorama/flagdesign/blob/master/flags.data.png)
+
+[PlantUML Source](https://github.com/hackorama/flagdesign/blob/master/flags.data.uml)
+
+
 
 ## Alternate Design Approaches
 
